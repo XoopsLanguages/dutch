@@ -82,4 +82,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Schakel het ingebouwde menubeheersysteem
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Talenbeheer inschakelen');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Beheer het register van landinstellingen, taalpakketten, statuscontroles en vertaaloverschrijvingen van de site.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'Starten in de taal van de browser');
 define('_MI_SYSTEM_BNAME14', 'Taalkeuze');

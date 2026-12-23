@@ -2,7 +2,7 @@
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'Vlag (optioneel)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Automatische vlag (op basis van taal)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Er wordt automatisch een vlag toegewezen. Kies een lokale PNG uit afbeeldingen/vlaggen om deze te overschrijven, of wis de bestandsnaam om de automatische keuze te herstellen.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Er wordt automatisch een vlag toegewezen. Kies een andere uit images/flags, of de automatische vlag om terug te gaan.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'Resultaten downloaden');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'Gedownload en geïnstalleerd');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP verzonden naar browser (niet geïnstalleerd)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', '%d bronbestanden bijgewerkt. Bronba
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'Codevoorbeeld');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'Filter op taalnaam of code');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'Geselecteerd (inclusief verborgen rijen):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'Toon nieuwe bezoekers de taal van hun browser, als die hier is ingeschakeld');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'Anders zien nieuwe bezoekers de standaardtaal. Het taalblok en de taal in het gebruikersprofiel hebben altijd voorrang.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'Vertaalcache leegmaken');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'Vernieuw vertalingen na handmatige bewerkingen. Wist ook alle weergegeven Smarty-uitvoercache.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'Vertaling en weergegeven Smarty-uitvoercaches gewist.');
