@@ -57,3 +57,9 @@ define('_OXYGEN_HELP_DESC_3', 'Als u meer hulp en informatie nodig heeft bij het
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Composer-pakketten');
 
+
+// ---- scaffolded for [dutch] from english/htdocs/modules/system/themes/default/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'Editors');
+define('_OXYGEN_DARK_MODE', 'Donkere modus');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'Geen gepubliceerd beveiligingsadvies betreft een geïnstalleerde versie (gecontroleerd met Packagist).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Adviescontrole niet beschikbaar.');

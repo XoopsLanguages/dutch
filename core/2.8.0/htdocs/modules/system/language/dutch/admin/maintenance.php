@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'Tabel(len) controleren');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'Tabel(len) analyseren');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'record(s)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'Tabel(len) optimaliseren');
+
+// ---- scaffolded for [dutch] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'De dumpmap kon niet worden aangemaakt of beveiligd, dus er is geen dump geschreven.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'De dump is geschreven, maar de rechten konden niet tot de eigenaar worden beperkt (0600). Controleer het bestand voordat u het op de server laat staan.');

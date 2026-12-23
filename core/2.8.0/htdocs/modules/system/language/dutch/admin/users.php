@@ -145,3 +145,6 @@ define('_AM_SYSTEM_USERS_USERSFOUND', '%s gebruiker(s) gevonden');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'Geen dergelijke gebruiker');
+
+// ---- scaffolded for [dutch] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'Het e-mailadres is niet geldig');

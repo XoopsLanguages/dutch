@@ -311,3 +311,33 @@ define('_MD_AM_TWOFACTORMODE', 'Tweefactorauthenticatie');
 define('_MD_AM_TWOFACTORMODEDSC', 'Uit pauzeert elke tweede-factor-controle terwijl de registratie van elk lid behouden blijft. Optioneel laat leden een authenticator-app of e-mailcodes registreren, en controleert leden die al geregistreerd zijn.');
 define('_MD_AM_TWOFACTORMODE_OFF', 'Uit (gepauzeerd)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Optioneel');
+
+// ---- scaffolded for [dutch] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'Editors');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'Werkbalkknoppen van SCEditor');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'Knoppen die in de SCEditor-werkbalk worden getoond. Ze behouden hun standaardvolgorde en -groepering; schakel een knop uit om hem te verbergen. De mp3-knop verschijnt alleen als de mp3-extensie is ingeschakeld in de config.php van de textsanitizer (xoops_data/configs/textsanitizer/).');
+define('_MD_AM_SCEDITOR_PLUGINS', 'SCEditor-plug-ins');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'Optionele SCEditor-plug-ins om te laden: autosave (herstelt niet-verzonden tekst), autoyoutube (zet geplakte YouTube-links om in video\'s), plaintext (plakken als platte tekst), undo (geschiedenis voor ongedaan maken/opnieuw).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'Emoticons inschakelen in SCEditor?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'Toont de emoticonknop en zet smileycodes tijdens het typen om in afbeeldingen. De smileys komen uit Systeem > Smilies.');
+define('_MD_AM_SCEDITOR_RESIZE', 'Formaat wijzigen van SCEditor toestaan?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'Laat gebruikers de onderrand slepen om het formaat van de editor te wijzigen.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'SCEditor met de inhoud laten meegroeien?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'Maakt de editor automatisch hoger naarmate de tekst groeit.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'Spellingcontrole inschakelen in SCEditor?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'Gebruikt tijdens het typen de spellingcontrole van de browser.');
+define('_MD_AM_SCEDITOR_WIDTH', 'Breedte van SCEditor');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'Standaardbreedte, bijvoorbeeld 100% of 600px. Een module die zijn eigen breedte instelt, behoudt die.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'Hoogte van SCEditor');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'Standaardhoogte, bijvoorbeeld 400px. Een module die zijn eigen hoogte instelt, behoudt die.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'Afbeeldingscategorie voor neerzetten in SCEditor');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'ID van de afbeeldingscategorie die afbeeldingen ontvangt die in de editor worden neergezet of geplakt (zie Systeem > Afbeeldingen). 0 schakelt dit uit. Alleen ingelogde gebruikers die naar die categorie mogen uploaden, kunnen afbeeldingen neerzetten.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— Standaard van de site —');

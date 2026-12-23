@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "Blok 'Wachtende inhoud' is vero
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Blokhoogte (regels)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Taal');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Taalweergave');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Vlaggenraster');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Vlaggen en eigen namen');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Alleen eigen namen');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Keuzelijst');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Kolommen (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Vlagbreedte in pixels (16–48)');

@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [dutch] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Wachtwoord tonen');
+define('_HIDE_PASSWORD', 'Wachtwoord verbergen');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Het account is niet opgeslagen: het huidige niveau kon niet worden gelezen. Probeer het opnieuw.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Het account is niet geactiveerd: de onthouden apparaten konden niet worden vergeten. Probeer het opnieuw.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Het account is niet opgeslagen: het niveau is intussen door iemand anders gewijzigd. Laad het account opnieuw en probeer het nog eens.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Het account kon niet worden opgeslagen.');

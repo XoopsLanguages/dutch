@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Reacties uitschakelen');
 define('_CM_USER', 'Naam');
 define('_CM_EMAIL', 'E-mail');
 define('_CM_URL', 'Website');
+
+// ---- scaffolded for [dutch] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'De reactie kon niet worden opgeslagen.');

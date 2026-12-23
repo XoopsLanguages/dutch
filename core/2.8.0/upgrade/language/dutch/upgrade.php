@@ -37,3 +37,6 @@ define('_CONTINUE', 'Doorgaan');
 define('XOOPS_ERROR_ENCOUNTERED', 'Fout');
 define('XOOPS_ERROR_SEE_BELOW', 'Zie hieronder voor berichten.');
 define('_FILE_ACCESS_ERROR', 'Kon geen toegang krijgen tot het bestand %s');
+
+// ---- scaffolded for [dutch] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Navigatie in-/uitschakelen');

@@ -11,7 +11,7 @@ define('_AM_TH_AGENT', 'AGENT');
 define('_AM_TH_TYPE', 'Typ');
 define('_AM_TH_DESCRIPTION', 'Beschrijving');
 define('_AM_TH_BADIPS','Slechte IP\'s<br><br><span style="font-weight:normal;">Schrijf elke IP een regel<br>leeg betekent dat alle IP\'s zijn toegestaan</span>');
-define('_AM_TH_GROUP1IPS','Toegestane IP\'s voor groep=1<br><br><span style="font-weight:normal;">Schrijf elke IP een regel.<br>192.168. betekent 192.168.*<br>blank betekent dat alle IP\'s zijn toegestaan</span>');
+define('_AM_TH_GROUP1IPS','Toegestane IP\'s voor groep=1<br><br><span style="font-weight:normal;">Voer per regel één adres of voorvoegsel in. Voorvoegsels eindigen op een punt of dubbele punt (192.168. of 2001:db8:).<br>Neem uw huidige IP op of laat het veld leeg om alle IP\'s toe te staan.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Compact logboek');
 define('_AM_BUTTON_COMPACTLOG', 'Comprimeren!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Gedupliceerde (IP,Type) records worden verwijderd');
@@ -66,3 +66,6 @@ define('_AM_ADMINSTATS_LAST_MONTH', 'Vorige maand');
 define('_AM_ADMINSTATS_LAST_WEEK', 'Vorige week');
 define('_AM_ADMINSTATS_LAST_DAY', 'Laatste dag');
 define('_AM_ADMINSTATS_LAST_HOUR', 'Laatste uur');
+
+// ---- scaffolded for [dutch] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Geen van beide lijsten is opgeslagen. Voer geldige adressen of voorvoegsels voor groep 1 in die uw huidige IP omvatten, of laat het veld leeg om alle IP\'s toe te staan.');

@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Links');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Artikelen');
+
+// ---- scaffolded for [dutch] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Geen gepubliceerd beveiligingsadvies betreft een geïnstalleerde versie (gecontroleerd met Packagist).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Adviescontrole niet beschikbaar.');

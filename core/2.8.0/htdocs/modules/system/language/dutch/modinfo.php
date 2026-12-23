@@ -79,7 +79,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'Privébericht');
 define('_MI_SYSTEM_MENUS_ACTIVE', 'Menusysteem inschakelen');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Schakel het ingebouwde menubeheersysteem in voor sitenavigatie');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Talenbeheer inschakelen');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Beheer het register van landinstellingen, taalpakketten, statuscontroles en vertaaloverschrijvingen van de site.');
 define('_MI_SYSTEM_BNAME14', 'Taalkeuze');

@@ -123,3 +123,21 @@ define('_US_DESCRIPTIONMAX', 'Maximale lengte: %s');
 
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Weet u zeker dat u wilt uitloggen?');
+
+// ---- scaffolded for [dutch] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'Het wachtwoord bevat een teken dat niet gebruikt kan worden.');
+define('_US_PWDTOOLONG', 'Het wachtwoord overschrijdt de maximale lengte.');
+define('_US_FORGETDEVICES', 'Onthouden apparaten vergeten');
+define('_US_FORGETDEVICES_CONFIRM', 'Voorkomen dat apparaten die dit account onthouden automatisch inloggen? Elk apparaat vraagt de volgende keer om uw wachtwoord. Sessies die al open zijn op andere apparaten blijven open tot ze aflopen; wijzig uw wachtwoord om ook die te beëindigen.');
+define('_US_FORGETDEVICES_DONE', 'Uw onthouden apparaten zijn vergeten. Elk apparaat vraagt de volgende keer om uw wachtwoord.');
+define('_US_FORGETDEVICES_FAILED', 'Uw onthouden apparaten konden niet worden vergeten. Probeer het later opnieuw.');
+define('_US_REMEMBER_NOT_CLEARED', 'Een onthouden login op dit apparaat kon niet op de server worden gewist. De eigenaar kan die stoppen met «Onthouden apparaten vergeten» in de accountinstellingen.');
+define('_US_LOGOUT_UNCONFIRMED', 'Dit apparaat is uitgelogd, maar de site kon niet bevestigen dat de onthouden login is geannuleerd. Als u denkt dat de cookie is gekopieerd, gebruik dan «Onthouden apparaten vergeten» of wijzig uw wachtwoord.');
+define('_US_REMEMBER_NOT_SAVED', 'U bent ingelogd, maar dit apparaat kon niet worden onthouden. De volgende keer wordt om uw wachtwoord gevraagd.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Webmasters');
+define('_US_GROUP_USERS', 'Geregistreerde gebruikers');
+define('_US_GROUP_ANONYMOUS', 'Anonieme gebruikers');
+define('_US_LANGUAGE', 'Taal');
+define('_US_LANGUAGE_DESC', 'Selecteer de taal voor uw account.');

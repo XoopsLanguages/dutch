@@ -50,3 +50,8 @@ define('_BANNERS_LOGIN_OK', 'OK');
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'Afgemeld bij het advertentiepaneel');
+
+// ---- scaffolded for [dutch] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Uitloggen uit het bannerklantengedeelte?');
+define('_BANNERS_LOGGED_OUT', 'U bent uitgelogd uit het bannerklantengedeelte.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'De statistieken van banner %d naar het e-mailadres van uw account sturen?');
